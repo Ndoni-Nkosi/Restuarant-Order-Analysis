@@ -38,3 +38,15 @@ The dim table called 'menu_items' consited of 36 rows and the followinf columns:
 - item_name
 - category
 - price
+
+## Executive Summary
+
+## Insights Deep Dive
+
+**Sales Trend Analysis**:
+
+**Popular and Least Popular Dishes**:
+
+**Restaurant Activity**:
+
+## Recommendations
